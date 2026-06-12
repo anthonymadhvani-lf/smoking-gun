@@ -1,0 +1,19 @@
+{
+  "name": "smoking-gun",
+  "owner": {
+    "name": "Anthony Madhvani"
+  },
+  "metadata": {
+    "description": "Revolver sound effect when Claude finds the smoking gun",
+    "version": "1.2.0"
+  },
+  "plugins": [
+    {
+      "name": "smoking-gun",
+      "source": "./",
+      "description": "Plays a revolver spin + gunshot whenever Claude says 'smoking gun' in a response",
+      "category": "fun",
+      "tags": ["sound", "fun"]
+    }
+  ]
+}

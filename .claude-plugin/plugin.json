@@ -1,0 +1,12 @@
+{
+  "name": "smoking-gun",
+  "description": "Plays a revolver sound effect whenever Claude says 'smoking gun' in a response",
+  "version": "1.2.0",
+  "author": {
+    "name": "Anthony Madhvani"
+  },
+  "homepage": "https://github.com/anthonymadhvani-lf/smoking-gun",
+  "repository": "https://github.com/anthonymadhvani-lf/smoking-gun",
+  "license": "MIT",
+  "keywords": ["sound", "fun", "hooks"]
+}
